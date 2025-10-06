@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+}
+
+.container {
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    width: 600px;
+}
+
+.register-form h2 {
+    text-align: center;
+    color: #5e4b8b;
+    margin-bottom: 25px;
+}
+
+.input-Name {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 18px;
+}
+
+.input-Name>div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.input-Name label {
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #333;
+}
+
+.input-Name input {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-Name input:focus {
+    border-color: #a18cd1;
+    outline: none;
+    box-shadow: 0 0 5px rgba(161, 140, 209, 0.5);
+}
+
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #333;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #a18cd1;
+    outline: none;
+    box-shadow: 0 0 5px rgba(161, 140, 209, 0.5);
+}
+
+.gender-group {
+    margin-bottom: 18px;
+}
+
+.gender-options {
+    display: flex;
+    gap: 15px;
+    margin-top: 6px;
+}
+
+.gender-options label {
+    font-size: 14px;
+    color: #444;
+}
+
+.checkbox-group {
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #555;
+    display: flex;
+    gap: 5px;
+}
+
+.register-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.register-btn:hover {
+    background: linear-gradient(135deg, #9b89d9, #f8a4e6);
+    transform: translateY(-2px);
+}
